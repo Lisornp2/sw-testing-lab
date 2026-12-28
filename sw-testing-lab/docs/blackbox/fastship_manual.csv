@@ -1,17 +1,13 @@
-# FastShip Manual Test Cases
 
-| TC | weight_kg | distance_km | member | expected_baht | technique |
-|---|---:|---:|---|---:|---|
-| TC01 | 0.2 | 20 | None | 50 | EP |
-| TC02 | 1.05 | 202 | Member | 190 | EP |
-| TC03 | 5.5 | 12 | None | 200 | EP |
-| TC04 | 0.05 | 20 | None | 0 | BVA |
-| TC05 | 15.5 | 501 | VIP | 467.50 | EP |
-| TC06 | 21.0 | 120 | Member | 0 | BVA |
-| TC07 | 8.5 | 34 | None | 200 | EP |
-| TC08 | 10.5 | 49 | None | 350 | EP |
-| TC09 | 1.5 | 5 | VIP | 85 | EP |
-| TC10 | 19.0 | 501 | Member | 522.50 | EP |
-| TC11 | 16.0 | 501 | None | 550 | EP |
-
-หมายเหตุ: ค่า 0 ใน TC04 และ TC06 ใช้แทนกรณีไม่รับจัดส่ง
+TC,weight_kg,distance_km,member,expected_baht,technique
+TC01,0.2,20,None,50,EP
+TC02,1.05,202,Member,190,EP
+TC03,5.5,12,None,200,EP
+TC04,0.05,20,None,0,BVA
+TC05,15.5,501,VIP,467.50,EP
+TC06,21.0,120,Member,0,BVA
+TC07,8.5,34,None,200,EP
+TC08,10.5,49,None,350,EP
+TC09,1.5,5,VIP,85,EP
+TC10,19.0,501,Member,522.50,EP
+TC11,16.0,501,None,550,EP
